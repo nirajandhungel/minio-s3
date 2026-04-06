@@ -138,6 +138,9 @@ docker start minio
 # Stop
 docker stop minio
 
+# Get Envs
+docker inspect minio
+
 # View logs
 docker logs minio
 ```
